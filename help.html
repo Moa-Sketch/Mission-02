@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pet Health Guide - Help</title>
     <link rel="stylesheet" href="pet.css" />
-    <script src="pet.js"></script>
+    <!-- Added defer value (learnt later in class but in this case the HTML elements are not being read first without the defer attribute) -->
+    <script src="pet.js" defer></script>
   </head>
   <body>
     <header>
@@ -23,7 +24,7 @@
     <!-- Box4 -->
       <h3>Pet Insurance Estimate</h3>
      
-      <!-- CREATE AN INSURANCE CALCULATOR NEEDS TO HAVE DROP DOWN. -->
+      <!-- INSURANCE CALCULATOR WITH DROP DOWN. -->
 
       <!-- Insurance cover levels -->
       <label for="coverageLevel">Cover Level:</label>
