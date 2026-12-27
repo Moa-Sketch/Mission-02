@@ -7,10 +7,10 @@ const petAge = document.getElementById("petAge");
 const coverageLevel = document.getElementById("coverageLevel");
 const resultElement = document.getElementById("result");
 
-
 // Fetch values from HTML inputs
 function calculateInsurance() {
     const selectedPet = petType.value;
+    // Parses a value as a string and returns an integer or 0.  
     const selectedAge = parseInt(petAge.value) || 0;
     const selectedCoverage = coverageLevel.value;
 
