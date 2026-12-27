@@ -3,7 +3,7 @@
     margin: 10px;
 }
 
-
+/* Background image for header */
 #head {
     text-align: right;
     font-weight: bolder;
@@ -17,6 +17,8 @@
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
     text-align: center;
+    /* Easier to show you can click */
+    cursor: pointer;
 }
 
 .nav-link {
@@ -34,7 +36,6 @@ a {
 h1,
 h2 {
     font-family: Arial, Helvetica, sans-serif;
-
 }
 
 #main {
@@ -45,53 +46,63 @@ h2 {
     border-radius: 50px;
 }
 
-/* Cat */
+/* Cat image */
 #imageBox1 {
     width: 50%;
     float: left;
     border-radius: 50px;
     justify-content: center;
+    padding: 10px;
 }
 
-/* Dog */
+/* Dog image */
 #imageBox2 {
     width: 65%;
     float: right;
     border-radius: 50px;
+    padding: 10px;
 }
 
-/* Rabbit */
+/* Rabbit image */
 #imageBox3 {
     width: 30%;
     float: left;
     border-radius: 50px;
+    padding: 10px;
 }
 
-/* Box1 */
+/* Box1 Cat text */
 .child-el1 {
     background-color: rgb(20, 197, 241);
     border-radius: 40px;
+    padding: 20px;
+    text-align: justify;
 }
 
-/* Box2 Dog */
+/* Box2 Dog text */
 .child-el2 {
     background-color: orange;
     border-radius: 40px;
+    padding: 20px;
+    text-align: justify;
 }
 
-/* Box3 Rabbit */
+/* Box3 Rabbit text */
 .child-el3 {
     background-color: rgb(197, 65, 209);
     border-radius: 40px;
+    padding: 20px;
+    text-align: justify;
 }
 
-/* Box4 Help */
+/* Box4 Help, insurance calculator */
 .child-el4 {
     background-color: rgb(20, 197, 241);
     border-radius: 40px;
+    padding: 20px;
 }
 
-/* Box5 Help */
+/* Box5 Help, contact form */
 .child-el5 {
     background-color: orange;
     border-radius: 40px;
@@ -99,6 +110,11 @@ h2 {
     flex-wrap: wrap;
     justify-content: center;
     padding: 20px;
+}
+
+/* Help, calculate estimate and send button */
+button {
+    cursor: pointer;
 }
 
 footer {
