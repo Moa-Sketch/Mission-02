@@ -21,10 +21,11 @@
     cursor: pointer;
 }
 
-.nav-link {
-    margin: 5px 10px;
+.nav-bar {
     padding: 15px 15px;
     display: flex;
+    justify-content: flex-end;
+    gap: 30px;
 }
 
 a {
